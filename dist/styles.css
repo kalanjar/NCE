@@ -101,3 +101,91 @@
 .brand-mark-strip strong{font-size:9px;letter-spacing:1.5px;font-weight:600}
 .brand-mark-strip small{font-size:10px;line-height:1.6;color:var(--muted)}
 @media(max-width:760px){.brand-mark-strip{padding:20px;align-items:flex-start;flex-direction:column;gap:10px}.brand-mark-strip img{width:220px;max-width:100%;height:70px}.brand-mark-strip small{font-size:10px}}
+
+
+/* NSE STUDIO — premium editorial refinement, December 2026.
+   Non-destructive visual layer; preserves existing imagery and interactions. */
+:root {
+  --paper:#f7f5ef;
+  --ivory:#eeeae0;
+  --ink:#242a23;
+  --muted:#656b61;
+  --brown:#2d382e;
+  --line:#d8d8cd;
+  --sans:'Montserrat',Arial,sans-serif;
+}
+body {font-family:var(--sans); background:var(--paper); color:var(--ink);}
+.site-header {background:var(--paper); border-bottom-color:var(--line); min-height:100px;}
+.site-header .wordmark {color:var(--ink);}
+.desktop-nav {background:#f1f0e9; border-bottom:1px solid var(--line);}
+.desktop-nav a {font-size:10px; font-weight:600; letter-spacing:.12em;}
+.desktop-nav a:hover,.desktop-nav a:focus-visible {color:#465a42;}
+.announcement {background:#263127; color:#f0ede4; letter-spacing:.13em;}
+.campaign-hero {background:#202821;}
+.campaign-shade {background:linear-gradient(90deg,rgba(13,23,17,.83) 0%,rgba(13,23,17,.62) 43%,rgba(13,23,17,.14) 100%);}
+.campaign-copy h1 {font-size:clamp(84px,9.3vw,148px); line-height:.86; letter-spacing:-.042em; text-wrap:balance;}
+.campaign-copy .eyebrow,.campaign-subtitle {letter-spacing:.18em;}
+.campaign-script {letter-spacing:.16em;}
+.campaign-copy .button {background:#ebe7db; color:#243127; min-height:52px; padding-inline:28px; transition:background-color .2s ease, transform .2s ease;}
+.campaign-copy .button:hover {background:#fffaf0; transform:translateY(-2px);}
+.hero-sock-link {font-weight:600; letter-spacing:.12em;}
+.section-wrap {scroll-margin-top:24px;}
+.concept-edit {padding-top:clamp(72px,8vw,116px); padding-bottom:clamp(65px,7vw,100px);}
+.concept-edit-heading {gap:clamp(30px,5vw,90px); margin-bottom:42px;}
+.concept-edit-heading h2 {letter-spacing:-.045em; text-wrap:balance;}
+.concept-edit-heading>p {font-size:13px; line-height:1.9;}
+.concept-grid {column-gap:20px; row-gap:42px;}
+.concept-card-image {background:#e8e5db; border-radius:3px; isolation:isolate;}
+.concept-card-image:after {content:""; pointer-events:none; position:absolute; inset:0; border:1px solid rgba(22,33,24,.055);}
+.concept-card a:focus-visible {outline:2px solid #536a4c; outline-offset:6px;}
+.concept-card h3 {margin-top:12px; letter-spacing:-.035em;}
+.concept-card p {font-size:12px; line-height:1.7;}
+.concept-card-meta {font-size:10px; letter-spacing:.09em;}
+.concept-edit-note {font-size:11px; line-height:1.8;}
+.lineup-intro>p,.lineup-description>p {font-size:13px; line-height:1.85;}
+.lineup-description {padding-top:40px; padding-bottom:34px;}
+.lineup-description h3 {letter-spacing:-.04em;}
+.lineup-row {min-height:390px;}
+.lineup-photo {min-height:390px;}
+.lineup-index,.lineup-material>span,.lineup-development {font-size:10px; letter-spacing:.12em;}
+.lineup-material strong {font-size:12px;}
+.lineup-photo-note {font-size:9px; letter-spacing:.08em;}
+.brand-placement-heading>p:last-child {font-size:13px;}
+.brand-mark-strip {background:#e8e9df; border:1px solid #dfe1d5;}
+.brand-mark-strip small {font-size:12px;}
+.brand-placement-grid figcaption {font-size:10px; letter-spacing:.09em;}
+.service-strip {border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+.signature-section .section-heading h2,.lineup-intro h2 {letter-spacing:-.035em;}
+.quick-order {border-color:var(--line);}
+.quick-order button:focus-visible,.concept-card a:focus-visible,.lineup-photo-scroll:focus-visible {outline-color:#526b4c;}
+button:focus-visible,a:focus-visible,input:focus-visible {outline:2px solid #526b4c; outline-offset:4px;}
+@media (max-width:760px) {
+  .site-header {min-height:78px; height:auto; padding-block:14px;}
+  .campaign-copy {padding:56px 24px 92px;}
+  .campaign-copy h1 {font-size:clamp(66px,15vw,104px); line-height:.9;}
+  .campaign-shade {background:linear-gradient(90deg,rgba(12,21,16,.84),rgba(12,21,16,.44));}
+  .campaign-copy .button {min-height:48px; padding-inline:20px; font-size:10px;}
+  .campaign-subtitle {line-height:1.7;}
+  .concept-edit {padding-top:62px; padding-bottom:58px;}
+  .concept-edit-heading h2 {font-size:clamp(55px,13vw,74px);}
+  .concept-edit-heading>p {font-size:12px; max-width:32rem;}
+  .concept-grid {gap:16px; padding-bottom:18px;}
+  .concept-card,.concept-card:nth-child(-n+2) {min-width:min(82vw,345px);}
+  .concept-card-meta {font-size:9px;}
+  .concept-card h3 {font-size:33px;}
+  .concept-card p {font-size:12px;}
+  .concept-edit-note {font-size:11px;}
+  .lineup-description {padding:30px 4px 26px;}
+  .lineup-description>p,.lineup-intro>p {font-size:12px; max-width:35rem;}
+  .lineup-index,.lineup-development,.lineup-material>span {font-size:10px;}
+  .lineup-row {min-height:0;}
+  .lineup-photo {min-height:0;}
+  .brand-placement-heading>p:last-child {font-size:12px;}
+  .brand-mark-strip small {font-size:12px;}
+  .brand-placement-grid figcaption {font-size:10px; line-height:1.5;}
+  .mobile-nav a,.mobile-nav button {min-height:44px;}
+}
+@media (prefers-reduced-motion:reduce) {
+  .campaign-copy .button {transition:none;}
+  .campaign-copy .button:hover {transform:none;}
+}
