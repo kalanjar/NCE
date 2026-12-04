@@ -203,3 +203,9 @@ button:focus-visible,a:focus-visible,input:focus-visible {outline:2px solid #526
 @media(max-width:900px){.collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.four-intro{display:block;padding-top:68px;padding-bottom:66px}.four-intro h2{font-size:clamp(54px,12vw,76px);margin-top:16px}.four-intro>p:not(.eyebrow){font-size:12px;margin:24px 0}.four-intro .text-link{display:inline-flex}.collection .product-grid{gap:20px 12px}.four-concept-note{font-size:11px}}
 @media(max-width:420px){.collection .product-grid{grid-template-columns:1fr 1fr}.collection .product-title-row{display:block}.collection .product-price{margin-top:5px}}
+
+/* Approved four-color identity: Ivory / Burgundy / Slate Blue / Black */
+:root{--accent-burgundy:#4F1C17;--accent-slate:#49565C}
+.four-intro h2 em{color:var(--accent-burgundy)}
+.four-intro .eyebrow{color:var(--accent-slate)}
+.collection .product-card:focus-within{outline-color:var(--accent-burgundy)}
