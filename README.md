@@ -2,11 +2,11 @@
 
 **Nature + Science + Everyday**
 
-A focused concept storefront showing four crew-sock color variants only: Ivory, Olive, Heather Grey and Black. Product images and prices are illustrative; no real checkout or ordering is available.
+A focused concept storefront showing four crew-sock color variants only: Ivory, Burgundy, Slate Blue and Black. Product images and prices are illustrative; no real checkout or ordering is available.
 
 [English](README.md) · [فارسی](README.fa.md)
 
-An editorial sock storefront built around an ivory, olive and charcoal collection. The interface is English; repository documentation is available in English and Persian.
+An editorial sock storefront built around an ivory, burgundy, slate blue and black collection. The interface is English; repository documentation is available in English and Persian.
 
 ## Run locally
 
@@ -29,7 +29,7 @@ npm run check
 
 ## Included
 
-- Sock-only homepage with four displayed colors: Ivory, Olive, Heather Grey and Black.
+- Sock-only homepage with four displayed colors: Ivory, Burgundy, Slate Blue and Black.
 - Editorial campaign, signature motif story, four-color product catalog and demo Quick Order.
 - Wishlist and shopping bag with browser-local persistence.
 - Responsive desktop/mobile styles and keyboard-operable dialogs.
@@ -77,4 +77,4 @@ Earlier versions of the homepage and five concept pages were rendered in Chromiu
 
 ## Four-color update (December 2026)
 
-The public-facing static site now presents only four illustrative crew sock variants. Older concept images remain in `dist/assets/` for historical reference, but five obsolete concept detail HTML pages were removed from the published `dist/` directory. The four variants currently reuse existing concept photography; final matching manufacturing samples and standardized colorway photography are still needed. The site remains a demo and no orders are processed.
+The public-facing static site now presents only four illustrative crew sock variants. Older concept images remain in `dist/assets/` for historical reference, but five obsolete concept detail HTML pages were removed from the published `dist/` directory. The four variants currently reuse existing concept photography. The burgundy (#4F1C17) and slate blue (#49565C) swatches and labels are updated in the site, but legacy olive/grey product imagery does not yet depict these exact fabric colors. Final color-matched product imagery, manufacturing samples and standardized photography are still needed. The site remains a demo and no orders are processed.
