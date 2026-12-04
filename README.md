@@ -1,12 +1,12 @@
-# NSE STUDIO
+# NSE STUDIO — Four Essential Sock Colors
 
 **Nature + Science + Everyday**
 
-A concept storefront for NSE STUDIO. The first collection is crew socks. The 2026 Edit adds five individual design-study pages for underwear and socks; boxer briefs and tank tops also appear as generated visual concepts. These studies are not purchasable products.
+A focused concept storefront showing four crew-sock color variants only: Ivory, Burgundy, Slate Blue and Black. Product images and prices are illustrative; no real checkout or ordering is available.
 
 [English](README.md) · [فارسی](README.fa.md)
 
-An editorial sock storefront built around an ivory, olive and charcoal collection. The interface is English; repository documentation is available in English and Persian.
+An editorial sock storefront built around an ivory, burgundy, slate blue and black collection. The interface is English; repository documentation is available in English and Persian.
 
 ## Run locally
 
@@ -29,16 +29,11 @@ npm run check
 
 ## Included
 
-- Full-width editorial campaign and a restrained molecular identity.
-- A 2026 Edit on the homepage, with individual detail pages for Flex Micro Brief, Relaxed Boxer, Dawn Rib Crew, Motion Quarter and Low Profile No-show. Each page presents its own image, silhouette, palette and proposed material direction, with clear concept status.
-- Ten sock designs, with a new molecular sunrise emblem on the featured Minimal Icon.
-- Generated six-color boxer brief and four-color tank top lineups, presented as future product concepts. The boxer waistband pairs one wordmark with one molecular sunrise emblem; tank back print and tag-free inner neck placement are shown in detail mockups.
-- NSE STUDIO branding with the Nature + Science + Everyday positioning and a three-part essentials lineup.
-- Quick Order with style selection, required size selection, quantity and live price.
-- Product details, size and care guides, collection filters, search and wishlist.
-- Shopping bag with quantity updates, removal, shipping calculation and order review.
-- Browser-local persistence for the bag and wishlist.
-- Responsive desktop/mobile layouts, keyboard-operable dialogs and reduced-motion support.
+- Sock-only homepage with four displayed colors: Ivory, Burgundy, Slate Blue and Black.
+- Editorial campaign, signature motif story, four-color product catalog and demo Quick Order.
+- Wishlist and shopping bag with browser-local persistence.
+- Responsive desktop/mobile styles and keyboard-operable dialogs.
+- Product image assets from previous concepts retained in the repository as an archive; underwear and tank tops are not shown on the homepage.
 
 ## Project structure
 
@@ -49,7 +44,6 @@ dist/
   concepts.css          2026 Edit and concept detail page styles
   app.js                Catalog and shopping interactions
   assets/               Optimized product and campaign images
-  products/             Five static design-study detail pages
 .openai/hosting.json    Existing private Sites project configuration
 docs/DESIGN.md          Design decisions and asset provenance
 README.fa.md           Persian documentation
@@ -67,7 +61,7 @@ The photography and collection board are concept assets. Product appearance, fab
 
 ## Validation
 
-The 2026 Edit homepage and all five detail pages were rendered in Chromium at 1440×900 and 390×844. All detail routes returned HTTP 200, all five product images loaded, and neither viewport showed document-level horizontal overflow or page errors. The original sock shopping flow was previously checked for style switching, required-size errors, bag updates, order review, search, wishlist and mobile navigation. `npm run check` validates JavaScript syntax.
+Earlier versions of the homepage and five concept pages were rendered in Chromium at 1440×900 and 390×844. All detail routes returned HTTP 200, all five product images loaded, and neither viewport showed document-level horizontal overflow or page errors. The original shopping flow was previously checked for style switching, required-size errors, bag updates, order review, search, wishlist and mobile navigation. `npm run check` validates JavaScript syntax.
 
 ---
 
@@ -80,3 +74,7 @@ The 2026 Edit homepage and all five detail pages were rendered in Chromium at 14
 برای راه‌اندازی محلی، توضیح قابلیت‌ها و محدودیت‌های نسخه نمایشی، [راهنمای کامل فارسی](README.fa.md) را بخوانید.
 
 </div>
+
+## Four-color update (December 2026)
+
+The public-facing static site now presents only four illustrative crew sock variants. Older concept images remain in `dist/assets/` for historical reference, but five obsolete concept detail HTML pages were removed from the published `dist/` directory. The four variants currently reuse existing concept photography. The burgundy (#4F1C17) and slate blue (#49565C) swatches and labels are updated in the site, but legacy olive/grey product imagery does not yet depict these exact fabric colors. Final color-matched product imagery, manufacturing samples and standardized photography are still needed. The site remains a demo and no orders are processed.
