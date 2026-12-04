@@ -1,8 +1,8 @@
-# NSE STUDIO
+# NSE STUDIO — Four Essential Sock Colors
 
 **Nature + Science + Everyday**
 
-A concept storefront for NSE STUDIO. The first collection is crew socks. The 2026 Edit adds five individual design-study pages for underwear and socks; boxer briefs and tank tops also appear as generated visual concepts. These studies are not purchasable products.
+A focused concept storefront showing four crew-sock color variants only: Ivory, Olive, Heather Grey and Black. Product images and prices are illustrative; no real checkout or ordering is available.
 
 [English](README.md) · [فارسی](README.fa.md)
 
@@ -29,16 +29,11 @@ npm run check
 
 ## Included
 
-- Full-width editorial campaign and a restrained molecular identity.
-- A 2026 Edit on the homepage, with individual detail pages for Flex Micro Brief, Relaxed Boxer, Dawn Rib Crew, Motion Quarter and Low Profile No-show. Each page presents its own image, silhouette, palette and proposed material direction, with clear concept status.
-- Ten sock designs, with a new molecular sunrise emblem on the featured Minimal Icon.
-- Generated six-color boxer brief and four-color tank top lineups, presented as future product concepts. The boxer waistband pairs one wordmark with one molecular sunrise emblem; tank back print and tag-free inner neck placement are shown in detail mockups.
-- NSE STUDIO branding with the Nature + Science + Everyday positioning and a three-part essentials lineup.
-- Quick Order with style selection, required size selection, quantity and live price.
-- Product details, size and care guides, collection filters, search and wishlist.
-- Shopping bag with quantity updates, removal, shipping calculation and order review.
-- Browser-local persistence for the bag and wishlist.
-- Responsive desktop/mobile layouts, keyboard-operable dialogs and reduced-motion support.
+- Sock-only homepage with four displayed colors: Ivory, Olive, Heather Grey and Black.
+- Editorial campaign, signature motif story, four-color product catalog and demo Quick Order.
+- Wishlist and shopping bag with browser-local persistence.
+- Responsive desktop/mobile styles and keyboard-operable dialogs.
+- Product image assets from previous concepts retained in the repository as an archive; underwear and tank tops are not shown on the homepage.
 
 ## Project structure
 
@@ -67,7 +62,7 @@ The photography and collection board are concept assets. Product appearance, fab
 
 ## Validation
 
-The 2026 Edit homepage and all five detail pages were rendered in Chromium at 1440×900 and 390×844. All detail routes returned HTTP 200, all five product images loaded, and neither viewport showed document-level horizontal overflow or page errors. The original sock shopping flow was previously checked for style switching, required-size errors, bag updates, order review, search, wishlist and mobile navigation. `npm run check` validates JavaScript syntax.
+Earlier versions of the homepage and five concept pages were rendered in Chromium at 1440×900 and 390×844. All detail routes returned HTTP 200, all five product images loaded, and neither viewport showed document-level horizontal overflow or page errors. The original sock shopping flow was previously checked for style switching, required-size errors, bag updates, order review, search, wishlist and mobile navigation. `npm run check` validates JavaScript syntax.
 
 ---
 
