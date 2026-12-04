@@ -44,7 +44,6 @@ dist/
   concepts.css          2026 Edit and concept detail page styles
   app.js                Catalog and shopping interactions
   assets/               Optimized product and campaign images
-  products/             Five static design-study detail pages
 .openai/hosting.json    Existing private Sites project configuration
 docs/DESIGN.md          Design decisions and asset provenance
 README.fa.md           Persian documentation
@@ -62,7 +61,7 @@ The photography and collection board are concept assets. Product appearance, fab
 
 ## Validation
 
-Earlier versions of the homepage and five concept pages were rendered in Chromium at 1440×900 and 390×844. All detail routes returned HTTP 200, all five product images loaded, and neither viewport showed document-level horizontal overflow or page errors. The original sock shopping flow was previously checked for style switching, required-size errors, bag updates, order review, search, wishlist and mobile navigation. `npm run check` validates JavaScript syntax.
+Earlier versions of the homepage and five concept pages were rendered in Chromium at 1440×900 and 390×844. All detail routes returned HTTP 200, all five product images loaded, and neither viewport showed document-level horizontal overflow or page errors. The original shopping flow was previously checked for style switching, required-size errors, bag updates, order review, search, wishlist and mobile navigation. `npm run check` validates JavaScript syntax.
 
 ---
 
@@ -75,3 +74,7 @@ Earlier versions of the homepage and five concept pages were rendered in Chromiu
 برای راه‌اندازی محلی، توضیح قابلیت‌ها و محدودیت‌های نسخه نمایشی، [راهنمای کامل فارسی](README.fa.md) را بخوانید.
 
 </div>
+
+## Four-color update (December 2026)
+
+The public-facing static site now presents only four illustrative crew sock variants. Older concept images remain in `dist/assets/` for historical reference, but five obsolete concept detail HTML pages were removed from the published `dist/` directory. The four variants currently reuse existing concept photography; final matching manufacturing samples and standardized colorway photography are still needed. The site remains a demo and no orders are processed.
